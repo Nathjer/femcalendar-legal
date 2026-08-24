@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad y eliminación de datos — FemCalendar</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --border: #d1d9e0;
+    --accent: #0969da;
+    --surface: #f6f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #9198a1;
+      --border: #3d444d;
+      --accent: #4493f8;
+      --surface: #151b23;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .5rem; }
+  h2 { font-size: 1.3rem; margin: 2.25rem 0 .75rem; padding-bottom: .3rem; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+  .updated { color: var(--muted); font-size: .925rem; margin: 0 0 2rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.4rem; }
+  li { margin: .35rem 0; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .925rem; }
+  th, td { border: 1px solid var(--border); padding: .6rem .7rem; text-align: left; vertical-align: top; }
+  th { background: var(--surface); font-weight: 600; }
+  code { background: var(--surface); padding: .1rem .35rem; border-radius: 4px; font-size: .875em; }
+  .path { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: .7rem .9rem; margin: .75rem 0; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>FemCalendar</h1>
+  <p class="updated">Última actualización: 24 de agosto de 2026</p>
+
+  <p>Esta página cubre la <a href="#privacy">política de privacidad</a> y la <a href="#delete-account">eliminación de cuenta y datos</a> de la app Android <strong>FemCalendar</strong> (paquete <code>com.n7dragons.femcalendar</code>).</p>
+
+  <h2 id="privacy">Política de privacidad</h2>
+
+  <p>Los datos de ciclo y medicación son <strong>datos de salud</strong> y se tratan como datos sensibles. Recolectamos solo lo necesario para las funciones descritas: predicciones y recordatorios.</p>
+
+  <h3>Qué se guarda</h3>
+  <ul>
+    <li>el nombre y la fecha de nacimiento del perfil;</li>
+    <li>las fechas y el flujo de tus ciclos;</li>
+    <li>las notas que escribas;</li>
+    <li>tu medicación y su cumplimiento;</li>
+    <li>tus preferencias de notificación.</li>
+  </ul>
+
+  <h3>Modo invitado</h3>
+  <p>En modo invitado, FemCalendar <strong>no sincroniza esos datos con Firebase ni con ningún servidor nuestro</strong>: quedan en este dispositivo. Tené en cuenta que Android puede incluir datos de las aplicaciones en las copias de seguridad del sistema, según la configuración de tu dispositivo.</p>
+
+  <h3>Con cuenta de Google</h3>
+  <p>Con cuenta de Google se guarda además tu email, en <strong>Firebase Authentication</strong> y <strong>Cloud Firestore</strong> —servicios de Google—, asociado a tu cuenta y cifrado en tránsito. Solo vos podés acceder a esos datos: las reglas del servidor los limitan a tu propia cuenta. Google los procesa como proveedor de la infraestructura.</p>
+
+  <h3>Recordatorios</h3>
+  <p>Los recordatorios se programan y se muestran en tu dispositivo; su contenido no viaja a ningún servidor.</p>
+
+  <h3>Publicidad</h3>
+  <p>Mostramos un banner publicitario con <strong>Google AdMob</strong>, que puede usar el identificador de publicidad del dispositivo. Donde la normativa lo exige, un formulario de consentimiento gestionado por Google (<strong>User Messaging Platform</strong>) decide qué puede usarse, y podés volver a abrirlo desde Configuración cuando esa opción esté disponible. FemCalendar no usa datos publicitarios para calcular tus ciclos, y no incorpora analítica ni herramientas de seguimiento propias.</p>
+
+  <h3>Eliminación</h3>
+  <p>Podés eliminar tus datos en cualquier momento desde <strong>Configuración → Cuenta</strong>. En modo invitado se borran los datos de este dispositivo; con cuenta de Google se eliminan además tus datos del servidor y tu cuenta. Los detalles están en la <a href="#delete-account">sección siguiente</a>.</p>
+
+  <h3>Contacto</h3>
+  <p>Para cualquier consulta sobre privacidad: <a href="mailto:n7.administrator@gmail.com">n7.administrator@gmail.com</a></p>
+
+  <h2 id="delete-account">Eliminación de cuenta y datos</h2>
+
+  <h3>Desde la app</h3>
+  <div class="path">Configuración → Cuenta</div>
+  <ul>
+    <li>En <strong>modo invitado</strong>: «Eliminar datos de este dispositivo».</li>
+    <li>Con <strong>cuenta de Google</strong>: «Eliminar cuenta y datos».</li>
+  </ul>
+  <p>La app pide una confirmación explícita antes de borrar. La acción es permanente y no es lo mismo que cerrar sesión.</p>
+
+  <h3>Qué se elimina</h3>
+  <ul>
+    <li>el perfil, con su nombre, fecha de nacimiento y apariencia;</li>
+    <li>todos los registros de ciclo, incluidas las notas;</li>
+    <li>la medicación y su historial de cumplimiento;</li>
+    <li>las preferencias de notificación, y los recordatorios programados se cancelan;</li>
+    <li>la sesión guardada en el dispositivo.</li>
+  </ul>
+  <p>Con cuenta de Google se elimina además, en el servidor, todo el contenido de <code>usuarios/{uid}</code> —perfiles, registros de ciclo, notificaciones, medicación y adherencia— y, por último, la propia cuenta en Firebase Authentication.</p>
+
+  <h3>Qué puede permanecer temporalmente</h3>
+  <p>No conservamos datos por obligación legal ni de ningún otro tipo. Ahora bien:</p>
+  <ul>
+    <li>las copias de respaldo operativas de Google Firebase pueden retener información durante un período limitado antes de reciclarse, según las políticas de Google;</li>
+    <li>si el respaldo del sistema Android está activado en tu dispositivo, puede existir una copia de los datos de la app fuera de nuestro alcance; se gobierna desde los ajustes de copia de seguridad de Android y de tu cuenta de Google.</li>
+  </ul>
+
+  <h3>Si no podés acceder a la app</h3>
+  <p>Escribí a <a href="mailto:n7.administrator@gmail.com">n7.administrator@gmail.com</a> <strong>desde el email asociado a tu cuenta de Google</strong>, indicando que querés eliminar tu cuenta y tus datos de FemCalendar. Usamos esa dirección de origen para verificar que la solicitud es tuya.</p>
+
+  <footer>
+    FemCalendar · <code>com.n7dragons.femcalendar</code> · Contacto: <a href="mailto:n7.administrator@gmail.com">n7.administrator@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
